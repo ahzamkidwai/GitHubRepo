@@ -51,3 +51,10 @@ MAX_FILE_SIZE_BYTES = MAX_FILE_SIZE_MB * 1024 * 1024
 MAX_REPOSITORY_SIZE_BYTES = (
     MAX_REPOSITORY_SIZE_MB * 1024 * 1024
 )
+
+QDRANT_STORAGE_PATH = (
+    BASE_DIR / "data" / "qdrant"
+)
+
+EMBEDDING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
+QDRANT_COLLECTION = "repository_code"
