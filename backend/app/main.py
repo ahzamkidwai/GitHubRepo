@@ -7,6 +7,7 @@ from app.api.repositories import router as repository_router
 from app.api.analysis import router as analysis_router
 from app.api.chunks import router as chunks_router
 from app.api.search import router as search_router
+from app.api.retrieval import router as retrieval_router
 
 
 app = FastAPI(
@@ -20,6 +21,7 @@ app.include_router(repository_router)
 app.include_router(analysis_router)
 app.include_router(chunks_router)
 app.include_router(search_router)
+app.include_router(retrieval_router)
 
 
 @app.get("/")
